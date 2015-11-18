@@ -27,17 +27,17 @@ weixin-sdk 是对微信公众平台API的封装：
 
 ##企业号
 
-- [开发设置](https://github.com/borball/weixin-sdk/wiki/qy-settings)
+- [开发设置](https://github.com/borball/weixin-sdk/wiki/企业号开发设置)
 
-- [消息和事件](https://github.com/borball/weixin-sdk/wiki/qy-messages)
+- [消息和事件](https://github.com/borball/weixin-sdk/wiki/企业号消息和事件)
 
-- [应用管理](https://github.com/borball/weixin-sdk/wiki/qy-agents)
+- [应用管理](https://github.com/borball/weixin-sdk/wiki/企业号应用管理)
 
-- [自定义菜单](https://github.com/borball/weixin-sdk/wiki/qy-menus)
+- [自定义菜单](https://github.com/borball/weixin-sdk/wiki/企业号自定义菜单)
 
-- [通讯录管理](https://github.com/borball/weixin-sdk/wiki/qy-contacts)
+- [通讯录管理](https://github.com/borball/weixin-sdk/wiki/企业号通讯录)
 
-- [素材管理](https://github.com/borball/weixin-sdk/wiki/qy-medias)
+- [素材管理](https://github.com/borball/weixin-sdk/wiki/企业号素材管理)
 
 
 

@@ -38,4 +38,4 @@
 - [开发设置](https://github.com/borball/weixin-sdk/wiki/微信支付开发设置)
 - [现金红包](https://github.com/borball/weixin-sdk/wiki/微信支付现金红包)
 - [企业付款](https://github.com/borball/weixin-sdk/wiki/微信支付企业付款)
-- [公众号支付](https://github.com/borball/weixin-sdk/wiki/微信支付企业付款)
+- [公众号支付](https://github.com/borball/weixin-sdk/wiki/微信公众号支付)

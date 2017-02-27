@@ -49,4 +49,5 @@
 
 ##常见问题
 
-- [SpringMVC 使用了 jackson-dataformat-xml 包之后，不能返回 JSON](https://www.oschina.net/question/answer?question=2152385&answer=1224314)
+- [SpringMVC 使用了 jackson-dataformat-xml 包之后，不能返回 JSON](https://www.oschina.net/question/answer?question=2152385&answer=1224314), @Acvrock, 和weixin-sdk有关吗? 如果没有直接关系我讲删掉这个链接以免误导大家。
+

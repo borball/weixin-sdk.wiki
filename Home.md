@@ -46,3 +46,7 @@
 ##小程序
 
 - [开发设置](https://github.com/borball/weixin-sdk/wiki/微信小程序开发设置)
+
+##常见问题
+
+- [SpringMVC 使用了 jackson-dataformat-xml 包之后，不能返回 JSON](https://www.oschina.net/question/answer?question=2152385&answer=1224314)

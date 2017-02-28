@@ -50,5 +50,5 @@
 ##常见问题
 
 - [SpringMVC 使用了 jackson-dataformat-xml 包之后，不能返回 JSON](https://www.oschina.net/question/answer?question=2152385&answer=1224314), @Acvrock, 和weixin-sdk有关吗? 如果没有直接关系我讲删掉这个链接以免误导大家。
-@borball 是我配置的问题，在 [weixin-sdk/weixin-pay/pom.xml 46 行](https://github.com/borball/weixin-sdk/blob/master/weixin-pay/pom.xml#L46)中有 jackson-dataformat-xml 会覆盖原有配置的 RequestMappingHandlerAdapter，导致默认输出 xml 格式，如果觉得没必要可以删除这个链接。
+@borball 是我配置的问题，在 [weixin-sdk/weixin-pay/pom.xml 46 行](https://github.com/borball/weixin-sdk/blob/master/weixin-pay/pom.xml#L46)中有 jackson-dataformat-xml 会覆盖项目中 Spring 原有配置的 message-converters，导致默认输出 xml 格式，需要显式指定message-converters，如果觉得没必要可以删除这个链接。
 

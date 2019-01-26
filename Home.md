@@ -2,6 +2,7 @@
 
 - [如何获取](https://github.com/borball/weixin-sdk/wiki/如何获取)
 
+***
 
 ## 企业号
 

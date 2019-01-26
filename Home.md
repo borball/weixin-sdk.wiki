@@ -1,9 +1,9 @@
-微信公众平台(服务号、订阅号、企业号、小程序)、微信开放平台和微信支付JAVA SDK
+# 微信公众平台(服务号、订阅号、企业号、小程序)、微信开放平台和微信支付JAVA SDK
 
 - [如何获取](https://github.com/borball/weixin-sdk/wiki/如何获取)
 
 
-##企业号
+## 企业号
 
 - [开发设置](https://github.com/borball/weixin-sdk/wiki/企业号开发设置)
 - [建立连接](https://github.com/borball/weixin-sdk/wiki/企业号建立连接)
@@ -16,7 +16,7 @@
 - [微信支付](https://github.com/borball/weixin-sdk/wiki/企业号微信支付)
 - [客服服务](https://github.com/borball/weixin-sdk/wiki/企业客服服务)
 
-##订阅号，服务号
+## 订阅号，服务号
 
 - [开发设置](https://github.com/borball/weixin-sdk/wiki/公众号开发设置)
 - [消息和事件](https://github.com/borball/weixin-sdk/wiki/公众号消息和事件)
@@ -28,12 +28,12 @@
 - [门店管理](https://github.com/borball/weixin-sdk/wiki/公众号门店管理)
 - [账号管理](https://github.com/borball/weixin-sdk/wiki/公众号账号管理)
 
-##开放平台
+## 开放平台
 
 - [开发设置](https://github.com/borball/weixin-sdk/wiki/开放平台开发设置)
 - [开放平台OAuth](https://github.com/borball/weixin-sdk/wiki/开放平台OAuth)
 
-##支付
+## 支付
 
 - [开发设置](https://github.com/borball/weixin-sdk/wiki/微信支付开发设置)
 - [现金红包](https://github.com/borball/weixin-sdk/wiki/微信支付现金红包)
@@ -41,12 +41,12 @@
 - [刷卡支付](https://github.com/borball/weixin-sdk/wiki/微信刷卡支付)
 - [公众号支付](https://github.com/borball/weixin-sdk/wiki/微信公众号支付)
 - [扫码支付](https://github.com/borball/weixin-sdk/wiki/微信扫码支付)
-- [小程序支付](https://github.com/borball/weixin-sdk/wiki/微信小程序支付)
+- [小程序支付](https://github.com/borball/weixin-sdk/wiki/微信小程序##支付)
 
-##小程序
+## 小程序
 
-- [开发设置](https://github.com/borball/weixin-sdk/wiki/微信小程序开发设置)
+- [开发设置](https://github.com/borball/weixin-sdk/wiki/微信小程序开发##设置)
 
-##常见问题
+## 常见问题
 
 

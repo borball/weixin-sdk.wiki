@@ -1,4 +1,4 @@
-#微信公众平台(服务号、订阅号、企业号、小程序)、微信开放平台和微信支付JAVA SDK
+微信公众平台(服务号、订阅号、企业号、小程序)、微信开放平台和微信支付JAVA SDK
 
 - [如何获取](https://github.com/borball/weixin-sdk/wiki/如何获取)
 
